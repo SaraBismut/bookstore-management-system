@@ -1,0 +1,16 @@
+const db=require('./db/mongoConnection');
+const express = require('express');
+const { CampaignModel } = require('./models/campaignsModel');
+const { FundraiserModel } = require('./models/fundraisersModel');
+donors = require('./routes/donors');
+donations=require('./routes/donations');
+fundraisers=require('./routes/fundraisers');
+groups=require('./routes/groups');
+campaigns=require('./routes/campaigns');
+const app = express();
+app.use('/donors', donors);
+app.use('/fundraisers', fundraisers);
+app.use('/donations', donations);
+app.use('/groups', groups);
+app.use('/campaigns',campaigns);
+app.listen(3000, () => console.log('our matching app is listening at port 3000'));

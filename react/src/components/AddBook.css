@@ -1,0 +1,137 @@
+.add-book-container {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 420px;
+    direction: ltr;
+}
+
+.form-title {
+    text-align: center;
+    color: #333;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.add-book-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; 
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column; 
+    gap: 2px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.form-input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+.categories-group {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 10px;
+}
+
+.checkbox-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.add-category-group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.add-category-group .form-input2 {
+    width: 280px;
+}
+
+.add-category-btn {
+    padding: 6px 10px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    white-space: nowrap;
+    font-size: 0.85rem;
+}
+
+.add-category-btn:hover {
+    background-color: #5a6268;
+}
+
+
+.button-group {
+    display: flex;
+    justify-content: center; 
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.submit-btn, .back-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.submit-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.submit-btn:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+}
+
+.back-btn {
+    background-color: #f1f1f1;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.back-btn:hover {
+    background-color: #e2e6ea;
+    transform: translateY(-2px);
+}
